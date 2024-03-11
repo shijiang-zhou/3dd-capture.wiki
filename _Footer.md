@@ -1,1 +1,1 @@
-如有任何疑問，請寫信至 ictime@gmail.com。
+Any questions, please write to ictime@gmail.com.
