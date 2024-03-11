@@ -16,19 +16,19 @@ Bienvenue sur le wiki 3DD Capture !
 1. Appuyez sur le bouton ![Enregistrer](https://apisfootwear.com/3ddcapture/record.svg) pour allumer l'appareil photo.
 2. Si c'est la première fois que vous utilisez l'application, l'étalonnage démarre immédiatement. Sinon, appuyez sur le bouton ![Ruler](https://apisfootwear.com/3ddcapture/ruler.svg) pour démarrer l'étalonnage manuellement.
 3. Appuyez sur OK pour continuer.
-4. Placez un papier au format lettre sur une table non blanche.
+4. Placez un papier au format A4 sur une table non blanche.
 5. Retournez le téléphone face vers le bas, centrez la caméra avant (pas le téléphone) avec le papier.
 6. Gardez le téléphone dans la même orientation que le papier.
 7. Gardez l'écran du téléphone parallèle au papier.
 8. N'essayez pas de regarder l'écran du téléphone.
-9. Élevez lentement le téléphone jusqu'à 12 pouces de hauteur.
+9. Soulevez lentement le téléphone jusqu'à 30 cm de hauteur.
 10. Retournez le téléphone, appuyez sur le bouton OK s'il indique que l'étalonnage est terminé. Sinon, le message jaune à l'écran devrait expliquer pourquoi.
 
 ### Capturer un objet
 
 1. Appuyez sur le bouton ![Enregistrer](https://apisfootwear.com/3ddcapture/record.svg) pour allumer la caméra si ce n'est pas déjà fait.
 2. Pointez la caméra vers l'objet et centrez la caméra (pas le téléphone) avec l'objet.
-3. Ajustez la distance pour que l'objet remplisse le rectangle vert. Normalement, la distance est d'environ 12 pouces.
+3. Ajustez la distance pour que l'objet remplisse le rectangle vert. Normalement, la distance est d'environ 30 cm.
 4. Appuyez sur la zone centrale de l'écran pour lancer la capture. Ne retournez pas le téléphone pour vérifier l’écran.
 5. L'image 3D s'affichera après quelques secondes.
 6. Vous pouvez faire pivoter l'image 3D en la faisant glisser.
@@ -40,7 +40,7 @@ Un miroir peut être fixé au téléphone à un angle de 45 degrés, juste derri
 1. Appuyez sur le bouton ![Enregistrer](https://apisfootwear.com/3ddcapture/record.svg) pour allumer la caméra si ce n'est pas déjà fait.
 2. Appuyez sur ![Mirror Gray](https://apisfootwear.com/3ddcapture/dock-gray.svg) s'il est gris.
 3. Pointez le miroir vers l'objet et centrez le miroir avec l'objet.
-4. Ajustez la distance pour que l'objet remplisse le rectangle vert. Normalement, la distance est d'environ 12 pouces.
+4. Ajustez la distance pour que l'objet remplisse le rectangle vert. Normalement, la distance est d'environ 30 cm.
 5. Appuyez sur la zone centrale de l'écran pour lancer la capture.
 6. L'image 3D s'affichera après quelques secondes.
 
@@ -70,3 +70,4 @@ Vous pouvez afficher les captures enregistrées précédemment sur votre télép
 1. Appuyez sur le bouton ![Importer](https://apisfootwear.com/3ddcapture/import.svg). La liste des captures enregistrées précédemment apparaîtra.
 2. Appuyez sur le fichier que vous souhaitez ouvrir. Le bouton ![Corbeille](https://apisfootwear.com/3ddcapture/trash.svg) apparaîtra, ce qui vous permettra de faire un peu de nettoyage.
 3. Appuyez à nouveau sur le bouton ![Importer](https://apisfootwear.com/3ddcapture/import.svg).
+
