@@ -16,19 +16,19 @@ Benvenuti nella wiki di 3DD Capture!
 1. Tocca il pulsante ![Registra](https://apisfootwear.com/3ddcapture/record.svg) per accendere la fotocamera.
 2. Se è la prima volta che utilizzi l'app, la calibrazione inizierà subito. Altrimenti, tocca il pulsante ![Ruler](https://apisfootwear.com/3ddcapture/ruler.svg) per avviare manualmente la calibrazione.
 3. Tocca OK per continuare.
-4. Posiziona un foglio di carta formato Lettera su un tavolo non bianco.
+4. Posiziona un foglio di carta formato A4 su un tavolo non bianco.
 5. Capovolgere il telefono in modo che sia rivolto verso il basso e centrare la fotocamera anteriore (non il telefono) con la carta.
 6. Mantieni il telefono nello stesso orientamento della carta.
 7. Mantieni lo schermo del telefono parallelo alla carta.
 8. Non provare a guardare lo schermo del telefono.
-9. Sollevare lentamente il telefono fino a 12 pollici di altezza.
+9. Sollevare lentamente il telefono fino a 30 cm di altezza.
 10. Capovolgere il telefono, toccare il pulsante OK se dice che la calibrazione è stata eseguita. In caso contrario, il messaggio giallo sullo schermo dovrebbe spiegare il motivo.
 
 ### Cattura oggetto
 
 1. Tocca il pulsante ![Registra](https://apisfootwear.com/3ddcapture/record.svg) per accendere la fotocamera, se non lo è già.
 2. Puntare la fotocamera verso l'oggetto e centrare la fotocamera (non il telefono) con l'oggetto.
-3. Regola la distanza in modo che l'oggetto riempia il rettangolo verde. Normalmente la distanza è di circa 12 pollici.
+3. Regola la distanza in modo che l'oggetto riempia il rettangolo verde. Normalmente la distanza è di circa 30 cm.
 4. Tocca l'area centrale dello schermo per avviare la cattura. Non capovolgere il telefono per controllare lo schermo.
 5. L'immagine 3D verrà mostrata dopo alcuni secondi.
 6. È possibile ruotare l'immagine 3D trascinando l'immagine 3D.
@@ -40,7 +40,7 @@ Benvenuti nella wiki di 3DD Capture!
 1. Tocca il pulsante ![Registra](https://apisfootwear.com/3ddcapture/record.svg) per accendere la fotocamera, se non lo è già.
 2. Tocca ![Mirror Grey](https://apisfootwear.com/3ddcapture/dock-gray.svg) se è grigio.
 3. Puntare lo specchio verso l'oggetto e centrare lo specchio con l'oggetto.
-4. Regola la distanza in modo che l'oggetto riempia il rettangolo verde. Normalmente la distanza è di circa 12 pollici.
+4. Regola la distanza in modo che l'oggetto riempia il rettangolo verde. Normalmente la distanza è di circa 30 cm.
 5. Tocca l'area centrale dello schermo per avviare la cattura.
 6. L'immagine 3D verrà mostrata dopo alcuni secondi.
 
@@ -70,3 +70,4 @@ Se vuoi condividere le acquisizioni con qualcuno, devi prima esportarle. Per esp
 1. Tocca il pulsante ![Importa](https://apisfootwear.com/3ddcapture/import.svg). Verrà visualizzato l'elenco delle acquisizioni salvate in precedenza.
 2. Tocca il file che desideri aprire. Apparirà il pulsante ![Cestino](https://apisfootwear.com/3ddcapture/trash.svg), che ti consentirà di fare un po' di pulizia.
 3. Tocca nuovamente il pulsante ![Importa](https://apisfootwear.com/3ddcapture/import.svg).
+
