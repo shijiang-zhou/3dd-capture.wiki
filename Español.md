@@ -16,19 +16,19 @@
 1. Toque el botón ![Grabar](https://apisfootwear.com/3ddcapture/record.svg) para encender la cámara.
 2. Si es la primera vez que utiliza la aplicación, la calibración comenzará de inmediato. De lo contrario, toque el botón ![Regla](https://apisfootwear.com/3ddcapture/ruler.svg) para iniciar la calibración manualmente.
 3. Toque Aceptar para continuar.
-4. Coloca un papel tamaño carta sobre una mesa que no sea blanca.
+4. Coloque un papel de tamaño A4 sobre una mesa que no sea blanca.
 5. Voltee el teléfono para que quede hacia abajo, centre la cámara frontal (no el teléfono) con el papel.
 6. Mantenga el teléfono en la misma orientación que el papel.
 7. Mantenga la pantalla del teléfono paralela al papel.
 8. No intentes mirar la pantalla del teléfono.
-9. Levante lentamente el teléfono hasta una altura de 12 pulgadas.
+9. Levante lentamente el teléfono hasta una altura de 30 cm.
 10. Voltee el teléfono hacia atrás, toque el botón Aceptar si dice que la calibración ha finalizado. De lo contrario, el mensaje amarillo en la pantalla debería explicar el motivo.
 
 ### Capturar objeto
 
 1. Toque el botón ![Grabar](https://apisfootwear.com/3ddcapture/record.svg) para encender la cámara si aún no lo está.
 2. Apunte la cámara hacia el objeto y centre la cámara (no el teléfono) con el objeto.
-3. Ajuste la distancia para que el objeto llene el rectángulo verde. Normalmente la distancia es de unas 12 pulgadas.
+3. Ajuste la distancia para que el objeto llene el rectángulo verde. Normalmente la distancia es de unos 30 cm.
 4. Toque el área central de la pantalla para iniciar la captura. No voltees el teléfono para revisar la pantalla.
 5. La imagen 3D se mostrará después de unos segundos.
 6. Puede rotar la imagen 3D arrastrándola.
@@ -40,7 +40,7 @@ Se puede sujetar un espejo al teléfono en un ángulo de 45 grados justo detrás
 1. Toque el botón ![Grabar](https://apisfootwear.com/3ddcapture/record.svg) para encender la cámara si aún no lo está.
 2. Toque ![Espejo gris](https://apisfootwear.com/3ddcapture/dock-gray.svg) si es gris.
 3. Apunte el espejo hacia el objeto y centre el espejo con el objeto.
-4. Ajuste la distancia para que el objeto llene el rectángulo verde. Normalmente la distancia es de unas 12 pulgadas.
+4. Ajuste la distancia para que el objeto llene el rectángulo verde. Normalmente la distancia es de unos 30 cm.
 5. Toque el área central de la pantalla para iniciar la captura.
 6. La imagen 3D se mostrará después de unos segundos.
 
