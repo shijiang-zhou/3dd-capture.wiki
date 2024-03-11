@@ -16,19 +16,19 @@ Willkommen im 3DD Capture-Wiki!
 1. Tippen Sie auf die Schaltfläche ![Aufnahme](https://apisfootwear.com/3ddcapture/record.svg), um die Kamera einzuschalten.
 2. Wenn Sie die App zum ersten Mal verwenden, beginnt die Kalibrierung sofort. Andernfalls tippen Sie auf die Schaltfläche ![Ruler](https://apisfootwear.com/3ddcapture/ruler.svg), um die Kalibrierung manuell zu starten.
 3. Tippen Sie auf OK, um fortzufahren.
-4. Legen Sie ein Papier im Letter-Format auf einen nicht weißen Tisch.
+4. Legen Sie ein A4-Papier auf einen nicht weißen Tisch.
 5. Drehen Sie das Telefon so, dass es nach unten zeigt, und zentrieren Sie die Frontkamera (nicht das Telefon) mit dem Papier.
 6. Halten Sie das Telefon in der gleichen Ausrichtung wie das Papier.
 7. Halten Sie den Telefonbildschirm parallel zum Papier.
 8. Versuchen Sie nicht, auf den Telefonbildschirm zu schauen.
-9. Heben Sie das Telefon langsam auf eine Höhe von 12 Zoll an.
+9. Heben Sie das Telefon langsam auf eine Höhe von 30 cm an.
 10. Drehen Sie das Telefon zurück und tippen Sie auf die Schaltfläche „OK“, wenn angezeigt wird, dass die Kalibrierung abgeschlossen ist. Wenn nicht, sollte die gelbe Meldung auf dem Bildschirm erklären, warum.
 
 ### Objekt erfassen
 
 1. Tippen Sie auf die Schaltfläche ![Aufnahme](https://apisfootwear.com/3ddcapture/record.svg), um die Kamera einzuschalten, falls dies noch nicht geschehen ist.
 2. Richten Sie die Kamera auf das Objekt und zentrieren Sie die Kamera (nicht das Telefon) auf das Objekt.
-3. Passen Sie den Abstand so an, dass das Objekt das grüne Rechteck ausfüllt. Normalerweise beträgt der Abstand etwa 12 Zoll.
+3. Passen Sie den Abstand so an, dass das Objekt das grüne Rechteck ausfüllt. Normalerweise beträgt der Abstand etwa 30 cm.
 4. Tippen Sie auf den mittleren Bereich des Bildschirms, um mit der Aufnahme zu beginnen. Drehen Sie das Telefon nicht um, um den Bildschirm zu überprüfen.
 5. Das 3D-Bild wird nach einigen Sekunden angezeigt.
 6. Sie können das 3D-Bild drehen, indem Sie es ziehen.
@@ -40,7 +40,7 @@ Direkt hinter der Kamera kann ein Spiegel im 45-Grad-Winkel am Telefon befestigt
 1. Tippen Sie auf die Schaltfläche ![Aufnahme](https://apisfootwear.com/3ddcapture/record.svg), um die Kamera einzuschalten, falls dies noch nicht geschehen ist.
 2. Tippen Sie auf ![Mirror Grey](https://apisfootwear.com/3ddcapture/dock-gray.svg), wenn es grau ist.
 3. Richten Sie den Spiegel auf das Objekt und zentrieren Sie den Spiegel mit dem Objekt.
-4. Passen Sie den Abstand so an, dass das Objekt das grüne Rechteck ausfüllt. Normalerweise beträgt der Abstand etwa 12 Zoll.
+4. Passen Sie den Abstand so an, dass das Objekt das grüne Rechteck ausfüllt. Normalerweise beträgt der Abstand etwa 30 cm.
 5. Tippen Sie auf den mittleren Bereich des Bildschirms, um mit der Aufnahme zu beginnen.
 6. Das 3D-Bild wird nach einigen Sekunden angezeigt.
 
