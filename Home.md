@@ -14,7 +14,7 @@ Welcome to the 3DD Capture wiki!
 ### Calibration
 
 1. Tap the ![Record](https://apisfootwear.com/3ddcapture/record.svg) button to turn on the camera.
-2. Select "No Mirror" option if no mirror is attached, or "Mirror Attached" if a mirror is attached.
+2. Select "No Mirror" ![No Mirror](https://apisfootwear.com/3ddcapture/dock-gray.svg) option if no mirror is attached, or "Mirror Attached" ![Mirror](https://apisfootwear.com/3ddcapture/dock.svg) if a mirror is attached.
 3. If it is the first time to use the app, the calibration will start right away. Otherwise, tap the ![Ruler](https://apisfootwear.com/3ddcapture/ruler.svg) button to start the calibration manually. 
 4. Place a letter-size paper on a non-white table.
 5. Tap OK to continue.
@@ -28,7 +28,7 @@ Welcome to the 3DD Capture wiki!
 ### Capture 3D Image
 
 1. Tap the ![Record](https://apisfootwear.com/3ddcapture/record.svg) button to turn on the camera if it is not already.
-2. Select "No Mirror" option if no mirror is attached, or "Mirror Attached" if a mirror is attached.
+2. Select "No Mirror" ![No Mirror](https://apisfootwear.com/3ddcapture/dock-gray.svg) option if no mirror is attached, or "Mirror Attached" ![Mirror](https://apisfootwear.com/3ddcapture/dock.svg) if a mirror is attached.
 3. Point the camera towards object and center the camera (not the phone) with the object.
 4. Keep the phone centered with the object, and keep this distance about 12 inches or 30 cm. 
 5. Tap the middle area of the screen to capture the 3D image.
