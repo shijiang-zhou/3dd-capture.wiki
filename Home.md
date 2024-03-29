@@ -36,7 +36,7 @@ Welcome to the 3DD Capture wiki!
 7. At the 3D result screen, you can flip, zoom in or zoom out by dragging, pinching inwards, or pinching outwards.
 
 ### Tips for Capturing without a Mirror
-1. If no mirror is attached, it is better to capture the 3D image without looking at screen, just keep the phone centered with the object, and keep this distance about 12 inches or 30 cm. 
+1. If no mirror is attached, it is better not to look at screen while capturing the 3D image, just keep the phone centered with the object, and keep this distance about 12 inches or 30 cm. 
 2. Increase the distance if the 3D result appears too small, or decrease the distance if the 3D result is cropped.
 3. If you really have to look at the phone screen, try to look at the phone screen from the direction of the target object. 
 
