@@ -1,6 +1,7 @@
 Welcome to the 3DD Capture wiki!
 
 ![3DD Capture Logo](https://apisfootwear.com/3ddcapture/3dd-120.png)
+<img src="https://apisfootwear.com/3ddcapture/3dd-120.png" style="width:80px; height:80px; border-radius: 20px; border: 1px solid #00c" />
 
 ## How to use 3DD Capture app
 
