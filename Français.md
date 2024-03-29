@@ -4,7 +4,7 @@ Bienvenue sur le wiki 3DD Capture !
 
 ## Comment utiliser l'application 3DD Capture
 
-###Installation
+### Installation
 
 1. Téléchargez l'application 3DD Capture depuis [App Store](https://apps.apple.com/us/app/3dd-capture/id1557989493)
 2. Lancez 3DD Capture après l'installation.
