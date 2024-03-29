@@ -6,7 +6,7 @@ Willkommen im 3DD Capture-Wiki!
 
 ### Einrichtung
 
-1. Laden Sie die 3DD Capture-App aus dem [App Store] herunter (https://apps.apple.com/us/app/3dd-capture/id1557989493).
+1. Laden Sie die 3DD Capture-App aus dem herunter [App Store](https://apps.apple.com/us/app/3dd-capture/id1557989493).
 2. Starten Sie 3DD Capture nach der Installation.
 3. Sie werden gebeten, die Erlaubnis zur Nutzung der Kamera zu erteilen. Tippen Sie auf OK.
 4. Lesen Sie alle Anweisungen auf dem Startbildschirm.
