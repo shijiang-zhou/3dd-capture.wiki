@@ -14,7 +14,7 @@
 ### Calibración
 
 1. Toque el botón ![Grabar](https://apisfootwear.com/3ddcapture/record.svg) para encender la cámara.
-2. Seleccione la opción "Sin espejo" ![Sin espejo](https://apisfootwear.com/3ddcapture/dock-gray.svg) si no hay ningún espejo adjunto, o "Espejo adjunto" ![Espejo](https:// apisfootwear.com/3ddcapture/dock.svg) si hay un espejo adjunto.
+2. Seleccione la opción "Sin espejo" ![Sin espejo](https://apisfootwear.com/3ddcapture/dock-gray.svg) si no hay ningún espejo adjunto, o "Espejo adjunto" ![Espejo](https://apisfootwear.com/3ddcapture/dock.svg) si hay un espejo adjunto.
 3. Si es la primera vez que utiliza la aplicación, la calibración comenzará de inmediato. De lo contrario, toque el botón ![Regla](https://apisfootwear.com/3ddcapture/ruler.svg) para iniciar la calibración manualmente.
 4. Coloca un papel tamaño carta sobre una mesa que no sea blanca.
 5. Toque Aceptar para continuar.
@@ -28,7 +28,7 @@
 ### Capturar imagen 3D
 
 1. Toque el botón ![Grabar](https://apisfootwear.com/3ddcapture/record.svg) para encender la cámara si aún no lo está.
-2. Seleccione la opción "Sin espejo". apisfootwear.com/3ddcapture/dock.svg) si hay un espejo adjunto.
+2. Seleccione la opción "Sin espejo" ![Sin espejo](https://apisfootwear.com/3ddcapture/dock-gray.svg) si no hay ningún espejo adjunto, o "Espejo adjunto" ![Espejo](https://apisfootwear.com/3ddcapture/dock.svg) si hay un espejo adjunto.
 3. Apunte la cámara hacia el objeto y centre la cámara (no el teléfono) con el objeto.
 4. Mantenga el teléfono centrado con el objeto y mantenga esta distancia de aproximadamente 12 pulgadas o 30 cm. No voltees el teléfono para mirar la pantalla.
 5. Toque el área central de la pantalla para capturar la imagen 3D.
