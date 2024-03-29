@@ -1,6 +1,6 @@
 Welcome to the 3DD Capture wiki!
 
-![3DD Capture Logo](https://apisfootwear.com/3ddcapture/3dd-80.png)
+![3DD Capture Logo](https://apisfootwear.com/3ddcapture/3dd-120.png)
 
 ## How to use 3DD Capture app
 
