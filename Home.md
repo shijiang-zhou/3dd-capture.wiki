@@ -14,60 +14,54 @@ Welcome to the 3DD Capture wiki!
 ### Calibration
 
 1. Tap the ![Record](https://apisfootwear.com/3ddcapture/record.svg) button to turn on the camera.
-2. If it is the first time to use the app, the calibration will start right away. Otherwise, tap the ![Ruler](https://apisfootwear.com/3ddcapture/ruler.svg) button to start the calibration manually. 
-3. Tap OK to continue.
+2. Select "No Mirror" option if no mirror is attached, or "Mirror Attached" if a mirror is attached.
+3. If it is the first time to use the app, the calibration will start right away. Otherwise, tap the ![Ruler](https://apisfootwear.com/3ddcapture/ruler.svg) button to start the calibration manually. 
 4. Place a letter-size paper on a non-white table.
-5. Flip the phone so that it is facing down, center the front camera (not the phone) with the paper.
-6. Keep the phone in the same orientation as the paper.
-7. Keep the phone screen parallel to the paper.
-8. Do not try to look at the phone screen.
-9. Slowly raise the phone to 12 inches high.
-10. Flip the phone back, tap OK button if it says the calibration is done. If not, the yellow message on screen should explain why.
+5. Tap OK to continue.
+6. Flip the phone so that it is facing down, center the front camera (not the phone) with the paper.
+7. Keep the phone in the same orientation as the paper.
+8. Keep the phone screen parallel to the paper.
+9. Do not try to look at the phone screen.
+10. Slowly raise the phone to 12 inches or 30cm high.
+11. Flip the phone back, tap OK button if it says the calibration is done. If not, the yellow message on screen should explain why.
 
-### Capture Object
-
-1. Tap the ![Record](https://apisfootwear.com/3ddcapture/record.svg) button to turn on the camera if it is not already.
-2. Point the camera towards object and center the camera (not the phone) with the object.
-3. Adjust the distance so that the object fills the green rectangle. Normally the distance is about 12 inches.
-4. Tap the middle area of the screen to start capture. Do not flip the phone to check the screen.
-5. The 3D image will be shown after a few seconds.
-6. You can rotate the 3D image by dragging the 3D image.
-
-### Using A Mirror
-
-A mirror can be clipped to the phone at 45 degree angle just behind the camera.
+### Capture 3D Image
 
 1. Tap the ![Record](https://apisfootwear.com/3ddcapture/record.svg) button to turn on the camera if it is not already.
-2. Tap the ![Mirror Gray](https://apisfootwear.com/3ddcapture/dock-gray.svg) if it is gray.
-3. Point the mirror towards object and center the mirror with the object.
-4. Adjust the distance so that the object fills the green rectangle. Normally the distance is about 12 inches.
-5. Tap the middle area of the screen to start capture.
-6. The 3D image will be shown after a few seconds.
+2. Select "No Mirror" option if no mirror is attached, or "Mirror Attached" if a mirror is attached.
+3. Point the camera towards object and center the camera (not the phone) with the object.
+4. Keep the phone centered with the object, and keep this distance about 12 inches or 30 cm. 
+5. Tap the middle area of the screen to capture the 3D image.
+6. The 3D result will apprear shortly after.
+7. At the 3D result screen, you can flip, zoom in or zoom out by dragging, pinching inwards, or pinching outwards.
 
-Note: If the result image is flipped, it means that either a mirror is attached but the mirror button is grayed out ![Mirror Gray](https://apisfootwear.com/3ddcapture/dock-gray.svg), or no mirror is attached but the mirror button is green ![Mirror Green](https://apisfootwear.com/3ddcapture/dock.svg). If so, delete the capture, and do it again using the correct configuration.
+### Tips for Capturing without a Mirror
+1. If no mirror is attached, it is better to capture the 3D image without looking at screen, just keep the phone centered with the object, and keep this distance about 12 inches or 30 cm. 
+2. Then increase the distance if the 3D result appears too small, or decrease the distance the 3D result is cropped.
+3. If you really have to look at the phone screen, try to look at the phone screen from the direction of the target object. 
 
-### Viewing Captures
+### Viewing 3D Images
 
-Once all angles of the object have been captured, you can navigate the scans using the on-screen buttons.
+Once all aspects of the object have been captured, you can navigate the 3D images using the on-screen buttons.
 
-1. To go to the previous capture, tap on ![Previous](https://apisfootwear.com/3ddcapture/prev.svg) button.
-2. To go to the next capture, tap on ![Next](https://apisfootwear.com/3ddcapture/next.svg) button.
-3. To delete the capture on screen, tap on ![Trash](https://apisfootwear.com/3ddcapture/trash.svg) button.
-4. To export all captures, tap on ![Export](https://apisfootwear.com/3ddcapture/export.svg) button.
-5. To view exported captures, tap on ![Import](https://apisfootwear.com/3ddcapture/import.svg) button.
+1. To go to the previous 3D image, tap on ![Previous](https://apisfootwear.com/3ddcapture/prev.svg) button.
+2. To go to the next 3D image, tap on ![Next](https://apisfootwear.com/3ddcapture/next.svg) button.
+3. To delete the 3D image on screen, tap on ![Trash](https://apisfootwear.com/3ddcapture/trash.svg) button.
+4. To export all 3D images, tap on ![Export](https://apisfootwear.com/3ddcapture/export.svg) button.
+5. To view exported 3D images, tap on ![Import](https://apisfootwear.com/3ddcapture/import.svg) button.
 
-### Exporting Captures
+### Exporting 3D Images
 
-If you want to share the captures with someone, they need to be exported first. To export all capture in a zip file:
+If you want to share the 3D images with someone, they need to be exported first. To export all 3D images in a zip file:
 
-1. Tap on ![Export](https://apisfootwear.com/3ddcapture/export.svg) button. List of capture saved previously will appear.
+1. Tap on ![Export](https://apisfootwear.com/3ddcapture/export.svg) button. List of 3D images saved previously will appear.
 2. Enter the name for the zip file, and tap OK button.
-3. If you want to delete any previous captures, tap on it and then tap on ![Trash](https://apisfootwear.com/3ddcapture/trash.svg) button. This way you can replace an old capture, otherwise you will not be able to save if the same name exists.
+3. If you want to delete any previous 3D images, tap on it and then tap on ![Trash](https://apisfootwear.com/3ddcapture/trash.svg) button. This way you can save as the old file name, otherwise you will not be able to save if the same name exists.
 
-### Importing Captures
+### Importing 3D Images
 
 You can view captures saved on your phone previously.
-1. Tap on ![Import](https://apisfootwear.com/3ddcapture/import.svg) button. List of capture saved previously will appear.
+1. Tap on ![Import](https://apisfootwear.com/3ddcapture/import.svg) button. List of 3D images saved previously will appear.
 2. Tap on the file you want to open. The ![Trash](https://apisfootwear.com/3ddcapture/trash.svg) button will appear, which allows you to do some cleanup.
 3. Tap on ![Import](https://apisfootwear.com/3ddcapture/import.svg) button again.
 
