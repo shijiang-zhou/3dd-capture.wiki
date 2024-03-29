@@ -1,6 +1,6 @@
 Benvenuti nella wiki di 3DD Capture!
 
-![Logo 3DD Capture](https://apisfootwear.com/3ddcapture/3dd-80.png)
+![Logo 3DD Capture](https://apisfootwear.com/3ddcapture/3dd-120-round.png)
 
 ## Come utilizzare l'app 3DD Capture
 
@@ -14,60 +14,53 @@ Benvenuti nella wiki di 3DD Capture!
 ### Calibrazione
 
 1. Tocca il pulsante ![Registra](https://apisfootwear.com/3ddcapture/record.svg) per accendere la fotocamera.
-2. Se è la prima volta che utilizzi l'app, la calibrazione inizierà subito. Altrimenti, tocca il pulsante ![Ruler](https://apisfootwear.com/3ddcapture/ruler.svg) per avviare manualmente la calibrazione.
-3. Tocca OK per continuare.
+2. Seleziona l'opzione "No Mirror" ![No Mirror](https://apisfootwear.com/3ddcapture/dock-gray.svg) se non è collegato alcun mirror, oppure "Specchio collegato" ![Mirror](https://apisfootwear.com/3ddcapture/dock.svg) se è collegato uno specchio.
+3. Se è la prima volta che utilizzi l'app, la calibrazione inizierà subito. Altrimenti, tocca il pulsante ![Ruler](https://apisfootwear.com/3ddcapture/ruler.svg) per avviare manualmente la calibrazione.
 4. Posiziona un foglio di carta formato A4 su un tavolo non bianco.
-5. Capovolgere il telefono in modo che sia rivolto verso il basso e centrare la fotocamera anteriore (non il telefono) con la carta.
-6. Mantieni il telefono nello stesso orientamento della carta.
-7. Mantieni lo schermo del telefono parallelo alla carta.
-8. Non provare a guardare lo schermo del telefono.
-9. Sollevare lentamente il telefono fino a 30 cm di altezza.
-10. Capovolgere il telefono, toccare il pulsante OK se dice che la calibrazione è stata eseguita. In caso contrario, il messaggio giallo sullo schermo dovrebbe spiegare il motivo.
+5. Tocca OK per continuare.
+6. Capovolgere il telefono in modo che sia rivolto verso il basso e centrare la fotocamera anteriore (non il telefono) con la carta.
+7. Mantieni il telefono nello stesso orientamento della carta.
+8. Mantieni lo schermo del telefono parallelo alla carta.
+9. Non provare a guardare lo schermo del telefono.
+10. Sollevare lentamente il telefono fino a 30 cm di altezza.
+11. Capovolgere il telefono, toccare il pulsante OK se dice che la calibrazione è stata eseguita. In caso contrario, il messaggio giallo sullo schermo dovrebbe spiegare il motivo.
 
-### Cattura oggetto
-
-1. Tocca il pulsante ![Registra](https://apisfootwear.com/3ddcapture/record.svg) per accendere la fotocamera, se non lo è già.
-2. Puntare la fotocamera verso l'oggetto e centrare la fotocamera (non il telefono) con l'oggetto.
-3. Regola la distanza in modo che l'oggetto riempia il rettangolo verde. Normalmente la distanza è di circa 30 cm.
-4. Tocca l'area centrale dello schermo per avviare la cattura. Non capovolgere il telefono per controllare lo schermo.
-5. L'immagine 3D verrà mostrata dopo alcuni secondi.
-6. È possibile ruotare l'immagine 3D trascinando l'immagine 3D.
-
-### Utilizzo di uno specchio
-
-È possibile agganciare uno specchio al telefono con un angolo di 45 gradi proprio dietro la fotocamera.
+### Cattura immagini 3D
 
 1. Tocca il pulsante ![Registra](https://apisfootwear.com/3ddcapture/record.svg) per accendere la fotocamera, se non lo è già.
-2. Tocca ![Mirror Grey](https://apisfootwear.com/3ddcapture/dock-gray.svg) se è grigio.
-3. Puntare lo specchio verso l'oggetto e centrare lo specchio con l'oggetto.
-4. Regola la distanza in modo che l'oggetto riempia il rettangolo verde. Normalmente la distanza è di circa 30 cm.
-5. Tocca l'area centrale dello schermo per avviare la cattura.
-6. L'immagine 3D verrà mostrata dopo alcuni secondi.
+2. Seleziona l'opzione "No Mirror" ![No Mirror](https://apisfootwear.com/3ddcapture/dock-gray.svg) se non è collegato alcun mirror, oppure "Specchio collegato" ![Mirror](https://apisfootwear.com/3ddcapture/dock.svg) se è collegato uno specchio.
+3. Puntare la fotocamera verso l'oggetto e centrare la fotocamera (non il telefono) con l'oggetto.
+4. Mantieni il telefono centrato rispetto all'oggetto e mantieni questa distanza di circa 12 pollici o 30 cm. Non capovolgere il telefono per guardare lo schermo del telefono.
+5. Tocca l'area centrale dello schermo per catturare l'immagine 3D.
+6. Il risultato 3D apparirà poco dopo.
+7. Nella schermata dei risultati 3D, puoi capovolgere, ingrandire o rimpicciolire trascinando, pizzicando verso l'interno o pizzicando verso l'esterno.
 
-Nota: se l'immagine risultante è capovolta, significa che è collegato uno specchio ma il pulsante Specchio è disattivato![Mirror Grey](https://apisfootwear.com/3ddcapture/dock-gray.svg) oppure non c'è specchio è collegato ma il pulsante dello specchio è verde![Mirror Green](https://apisfootwear.com/3ddcapture/dock.svg). In tal caso, elimina l'acquisizione e ripeti l'operazione utilizzando la configurazione corretta.
+### Suggerimenti per scattare foto senza specchio
+1. Se non è collegato alcuno specchio, è meglio non guardare lo schermo durante l'acquisizione dell'immagine 3D, mantenere semplicemente il telefono centrato rispetto all'oggetto e mantenere questa distanza di circa 12 pollici o 30 cm.
+2. Aumentare la distanza se il risultato 3D appare troppo piccolo oppure diminuire la distanza se il risultato 3D è ritagliato.
+3. Se proprio devi guardare lo schermo del telefono, prova a guardarlo dalla direzione dell'oggetto target.
 
-### Visualizzazione delle acquisizioni
+### Visualizzazione di immagini 3D
 
-Una volta catturati tutti gli angoli dell'oggetto, puoi navigare tra le scansioni utilizzando i pulsanti sullo schermo.
+Una volta catturati tutti gli aspetti dell'oggetto, puoi navigare tra le immagini 3D utilizzando i pulsanti sullo schermo.
 
-1. Per passare all'acquisizione precedente, toccare il pulsante ![Precedente](https://apisfootwear.com/3ddcapture/prev.svg).
-2. Per passare all'acquisizione successiva, toccare il pulsante ![Avanti](https://apisfootwear.com/3ddcapture/next.svg).
-3. Per eliminare l'acquisizione sullo schermo, toccare il pulsante ![Cestino](https://apisfootwear.com/3ddcapture/trash.svg).
-4. Per esportare tutte le acquisizioni, toccare il pulsante ![Esporta](https://apisfootwear.com/3ddcapture/export.svg).
-5. Per visualizzare le acquisizioni esportate, toccare il pulsante ![Importa](https://apisfootwear.com/3ddcapture/import.svg).
+1. Per passare all'immagine 3D precedente, toccare il pulsante ![Previous](https://apisfootwear.com/3ddcapture/prev.svg).
+2. Per passare all'immagine 3D successiva, toccare il pulsante ![Avanti](https://apisfootwear.com/3ddcapture/next.svg).
+3. Per eliminare l'immagine 3D sullo schermo, toccare il pulsante ![Cestino](https://apisfootwear.com/3ddcapture/trash.svg).
+4. Per esportare tutte le immagini 3D, toccare il pulsante ![Esporta](https://apisfootwear.com/3ddcapture/export.svg).
+5. Per visualizzare le immagini 3D esportate, toccare il pulsante ![Importa](https://apisfootwear.com/3ddcapture/import.svg).
 
-### Esportazione delle acquisizioni
+### Esportazione di immagini 3D
 
-Se vuoi condividere le acquisizioni con qualcuno, devi prima esportarle. Per esportare tutte le acquisizioni in un file zip:
+Se desideri condividere le immagini 3D con qualcuno, devi prima esportarle. Per esportare tutte le immagini 3D in un file ZIP:
 
-1. Tocca il pulsante ![Esporta](https://apisfootwear.com/3ddcapture/export.svg). Verrà visualizzato l'elenco delle acquisizioni salvate in precedenza.
-2. Immettere il nome per il file zip e toccare il pulsante OK.
-3. Se desideri eliminare eventuali acquisizioni precedenti, toccala, quindi tocca il pulsante ![Cestino](https://apisfootwear.com/3ddcapture/trash.svg). In questo modo puoi sostituire una vecchia cattura, altrimenti non potrai salvare se esiste lo stesso nome.
+1. Tocca il pulsante ![Esporta](https://apisfootwear.com/3ddcapture/export.svg). Verrà visualizzato l'elenco delle immagini 3D salvate in precedenza.
+2. Immettere il nome per il file ZIP e toccare il pulsante OK.
+3. Se desideri eliminare eventuali immagini 3D precedenti, toccala e quindi tocca il pulsante ![Cestino](https://apisfootwear.com/3ddcapture/trash.svg). In questo modo puoi salvare con il vecchio nome del file, altrimenti non sarai in grado di salvare se esiste lo stesso nome.
 
-###Importazione delle acquisizioni
+### Importazione di immagini 3D
 
 È possibile visualizzare le acquisizioni salvate in precedenza sul telefono.
-1. Tocca il pulsante ![Importa](https://apisfootwear.com/3ddcapture/import.svg). Verrà visualizzato l'elenco delle acquisizioni salvate in precedenza.
+1. Tocca il pulsante ![Importa](https://apisfootwear.com/3ddcapture/import.svg). Verrà visualizzato l'elenco delle immagini 3D salvate in precedenza.
 2. Tocca il file che desideri aprire. Apparirà il pulsante ![Cestino](https://apisfootwear.com/3ddcapture/trash.svg), che ti consentirà di fare un po' di pulizia.
 3. Tocca nuovamente il pulsante ![Importa](https://apisfootwear.com/3ddcapture/import.svg).
-
